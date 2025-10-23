@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peer Connections Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .poster {
+            max-width: 1000px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .content {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0;
+        }
+        
+        .section {
+            padding: 30px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .section:nth-child(odd) {
+            border-right: 1px solid #eee;
+        }
+        
+        .section:nth-child(1), .section:nth-child(2) {
+            background-color: #f8fafc;
+        }
+        
+        .section:nth-child(3), .section:nth-child(4) {
+            background-color: #ffffff;
+        }
+        
+        .section:nth-child(5), .section:nth-child(6) {
+            background-color: #f8fafc;
+        }
+        
+        .section-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+        
+        .icon {
+            font-size: 1.8rem;
+            margin-right: 15px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #3498db;
+            color: white;
+        }
+        
+        .section h2 {
+            font-size: 1.5rem;
+        }
+        
+        .section-content {
+            line-height: 1.6;
+        }
+        
+        .section-content p {
+            margin-bottom: 15px;
+            color: #34495e;
+        }
+        
+        .list {
+            padding-left: 20px;
+            margin: 15px 0;
+        }
+        
+        .list li {
+            margin-bottom: 10px;
+            color: #34495e;
+        }
+        
+        .highlight {
+            background: #e3f2fd;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #3498db;
+            margin: 20px 0;
+        }
+        
+        .tip-box {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #2ecc71;
+            margin: 20px 0;
+        }
+        
+        .footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+            
+            .section:nth-child(odd) {
+                border-right: none;
+            }
+            
+            .header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="poster">
+        <div class="header">
+            <h1>Peer Connections</h1>
+            <p>Building Your Support Network for Success and Well-being</p>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <div class="section-title">
+                    <div class="icon">👥</div>
+                    <h2>What Are Peers?</h2>
+                </div>
+                <div class="section-content">
+                    <p>Peers are individuals who share similar characteristics, experiences, or status. They are people in your same general age group, life stage, or environment who face comparable challenges and opportunities.</p>
+                    
+                    <div class="highlight">
+                        <p><strong>Examples of peer groups:</strong></p>
+                        <ul class="list">
+                            <li>Classmates in your school or program</li>
+                            <li>Colleagues at your workplace</li>
+                            <li>People with shared interests or hobbies</li>
+                            <li>Individuals in similar life transitions</li>
+                            <li>Members of your community or organization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-title">
+                    <div class="icon">💪</div>
+                    <h2>Why Peers Matter</h2>
+                </div>
+                <div class="section-content">
+                    <p>Positive peer relationships provide essential support for personal growth, learning, and well-being.</p>
+                    
+                    <ul class="list">
+                        <li><strong>Emotional Support:</strong> Peers understand your experiences and can offer empathy</li>
+                        <li><strong>Learning Opportunities:</strong> Share knowledge, skills, and different perspectives</li>
+                        <li><strong>Motivation:</strong> Encourage each other to achieve goals and overcome challenges</li>
+                        <li><strong>Social Development:</strong> Practice communication, cooperation, and conflict resolution</li>
+                        <li><strong>Identity Formation:</strong> Help define values and interests through shared experiences</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-title">
+                    <div class="icon">🔍</div>
+                    <h2>Identifying Your Peers</h2>
+                </div>
+                <div class="section-content">
+                    <p>Finding your peer group starts with recognizing shared contexts and interests.</p>
+                    
+                    <ul class="list">
+                        <li><strong>Look for common ground:</strong> Shared classes, workplaces, hobbies, or goals</li>
+                        <li><strong>Notice similarities:</strong> Values, challenges, aspirations, or experiences</li>
+                        <li><strong>Observe interactions:</strong> Who responds positively to your ideas and presence?</li>
+                        <li><strong>Join groups:</strong> Clubs, organizations, or online communities related to your interests</li>
+                        <li><strong>Attend events:</strong> Workshops, social gatherings, or activities where you might meet like-minded people</li>
+                    </ul>
+                    
+                    <div class="tip-box">
+                        <p><strong>Tip:</strong> Your peers don't need to be exactly like you. Diversity within peer groups enriches perspectives and learning.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-title">
+                    <div class="icon">🤝</div>
+                    <h2>Building Peer Relationships</h2>
+                </div>
+                <div class="section-content">
+                    <p>Strong peer connections develop through consistent, positive interactions.</p>
+                    
+                    <ul class="list">
+                        <li><strong>Initiate conversations:</strong> Ask open-ended questions about interests and experiences</li>
+                        <li><strong>Practice active listening:</strong> Show genuine interest in what others share</li>
+                        <li><strong>Offer support:</strong> Help peers when they face challenges</li>
+                        <li><strong>Share appropriately:</strong> Gradually open up about your own experiences and feelings</li>
+                        <li><strong>Respect boundaries:</strong> Understand and honor personal limits and differences</li>
+                        <li><strong>Collaborate:</strong> Work together on projects or shared interests</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-title">
+                    <div class="icon">😊</div>
+                    <h2>Getting Comfortable with Peers</h2>
+                </div>
+                <div class="section-content">
+                    <p>Building comfort in peer relationships takes time and practice.</p>
+                    
+                    <ul class="list">
+                        <li><strong>Start small:</strong> Begin with brief interactions and gradually increase time together</li>
+                        <li><strong>Find common activities:</strong> Shared tasks or hobbies can ease social pressure</li>
+                        <li><strong>Be authentic:</strong> Let your genuine personality show rather than trying to impress</li>
+                        <li><strong>Manage expectations:</strong> Not every interaction needs to lead to a deep friendship</li>
+                        <li><strong>Practice self-compassion:</strong> It's normal to feel awkward sometimes</li>
+                        <li><strong>Focus on learning:</strong> View social interactions as opportunities to grow</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <div class="section-title">
+                    <div class="icon">🌟</div>
+                    <h2>Maintaining Positive Connections</h2>
+                </div>
+                <div class="section-content">
+                    <p>Healthy peer relationships require ongoing attention and care.</p>
+                    
+                    <ul class="list">
+                        <li><strong>Communicate regularly:</strong> Check in with peers and maintain connection</li>
+                        <li><strong>Show appreciation:</strong> Acknowledge and value your peers' contributions</li>
+                        <li><strong>Resolve conflicts constructively:</strong> Address disagreements with respect and openness</li>
+                        <li><strong>Balance giving and receiving:</strong> Both support peers and accept support when needed</li>
+                        <li><strong>Respect individuality:</strong> Appreciate differences while valuing common ground</li>
+                        <li><strong>Set healthy boundaries:</strong> Maintain your well-being while being available to others</li>
+                    </ul>
+                    
+                    <div class="tip-box">
+                        <p><strong>Remember:</strong> Quality matters more than quantity. A few strong, positive peer relationships can be more valuable than many superficial ones.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Strong peer relationships contribute to academic success, career development, and personal well-being.</p>
+        </div>
+    </div>
+</body>
+</html>
